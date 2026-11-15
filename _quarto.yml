@@ -134,6 +134,14 @@ website:
       - icon: github
         href: https://github.com/henriquealvarenga/Literature_Review
 
+# Data de publicação do livro: o dia do registro do ISBN 978-65-01-96182-8
+# na CBL (24/02/2026). É fixa de propósito e vale para todas as páginas. Não
+# use "today" nem "last-modified" (aqui ou no cabeçalho dos capítulos): o
+# Quarto mostra este campo como "Data de Publicação", e a data mudaria a cada
+# renderização. Sempre em formato ISO (AAAA-MM-DD).
+date: 2026-02-24
+date-format: "D [de] MMMM [de] YYYY"
+
 format:
   html:
     theme: 

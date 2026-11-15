@@ -4,7 +4,6 @@ toc: false
 sidebar: false
 page-layout: full
 author: []
-date: ""
 ---
 
 ```{=html}
