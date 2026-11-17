@@ -25,6 +25,8 @@ Porque este projeto **NÃO tem chunks de código executável**. Verifique:
 - Os scripts em [`code/`](code/) (`forestplot.r`, `forestplot.py`) **NÃO são
   executados durante o render** — são scripts standalone que foram rodados uma vez
   para gerar as imagens estáticas em [`images/`](images/).
+  Para rodar de novo o `forestplot.py`: `uv run code/forestplot.py` (ambiente em
+  `pyproject.toml` + `uv.lock`, com o Python do uv; a figura sai na pasta atual).
 - Não há chamadas a APIs/internet durante o render.
 
 Como o conteúdo do site é 100% determinístico a partir dos `.qmd`/`.css`/`.scss`,
@@ -101,6 +103,8 @@ já está configurado.
 
 **Workflow simples** (sem R/Python no CI, sem `_freeze/`):
 
+- O workflow chama o CI compartilhado do `quarto-site-tools` (repositório
+  privado do autor): valida as regras do site e a bibliografia, monta e publica.
 - Sem chunks executáveis → CI só precisa do Quarto.
 - Render do zero a cada push (~30s).
 - Output `docs/` é **gerado pelo CI** e publicado, mas nunca versionado.

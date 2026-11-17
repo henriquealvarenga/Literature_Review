@@ -1,0 +1,13 @@
+[project]
+name = "literature-review"
+version = "0.1.0"
+description = "Ambiente Python do script próprio code/forestplot.py (gerou a figura do forest plot; não roda no render). Validadores e CI vêm do quarto-site-tools."
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.9,<4",
+    "numpy>=2,<3",
+]
+
+[tool.uv]
+package = false                     # o livro não é um pacote Python
+python-preference = "only-managed"  # só Python instalado pelo uv; nunca o da Apple nem o do Homebrew

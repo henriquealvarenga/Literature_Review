@@ -1,44 +1,24 @@
-name: Publish site
+name: Publicar
+
+# CI compartilhado, numa versão fixa de henriquealvarenga/quarto-site-tools:
+# valida (regras do site e bibliografia), monta com o Quarto e publica no
+# GitHub Pages. Pull requests só validam e montam. As versões do Quarto, do
+# Python e das actions ficam lá; aqui só a versão das ferramentas (@vX.Y.Z).
+#
+# Pré-requisito: Settings → Pages → Build and deployment → Source: GitHub Actions
 
 on:
   push:
     branches: [main]
-  workflow_dispatch:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:    # permite rodar manualmente na aba Actions
 
 permissions:
   contents: read
   pages: write
-  id-token: write
-
-concurrency:
-  group: pages
-  cancel-in-progress: false
+  id-token: write       # exigido para publicar no GitHub Pages
 
 jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Set up Quarto
-        uses: quarto-dev/quarto-actions/setup@v2
-
-      - name: Render site
-        run: quarto render
-
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: docs
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+  publicar:
+    uses: henriquealvarenga/quarto-site-tools/.github/workflows/publish.yml@v1.3.1
