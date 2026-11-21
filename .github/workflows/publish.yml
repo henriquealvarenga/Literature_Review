@@ -21,4 +21,4 @@ permissions:
 
 jobs:
   publicar:
-    uses: henriquealvarenga/quarto-site-tools/.github/workflows/publish.yml@v1.3.1
+    uses: henriquealvarenga/quarto-site-tools/.github/workflows/publish.yml@v1.4.0
