@@ -148,7 +148,7 @@ Alta heterogeneidade (I² \> 75%) é um sinal de alerta. Antes de apresentar uma
 
 ## Forest plot (gráfico de floresta)
 
-O forest plot é a representação visual padrão de uma meta-análise [@lewis2001]. Ele mostra:
+O forest plot é a representação visual padrão de uma meta-análise [@lewis2001forest]. Ele mostra:
 
 -   Cada estudo como um **quadrado** (tamanho proporcional ao peso)
 -   O **intervalo de confiança** de cada estudo como linha horizontal
@@ -174,7 +174,7 @@ Estudos com resultados positivos ou significativos têm maior probabilidade de s
 
 **Funnel plot (gráfico de funil):** gráfico de dispersão do tamanho do efeito versus precisão (ou tamanho da amostra). Assimetria sugere viés de publicação.
 
-**Teste de Egger:** teste estatístico para assimetria do funnel plot [@egger1997].
+**Teste de Egger:** teste estatístico para assimetria do funnel plot [@egger1997bias].
 
 ::: {.callout-tip}
 ## Dica prática
@@ -265,8 +265,8 @@ Análises de subgrupo devem ser planejadas previamente no protocolo. Análises e
 -   @borenstein2009 — Introduction to Meta-Analysis
 -   @glass1976 — Primary, secondary, and meta-analysis of research
 -   @higgins2003 — Measuring inconsistency in meta-analyses
--   @egger1997 — Bias in meta-analysis detected by a simple, graphical test
--   @lewis2001 — Forest plots: trying to see the wood and the trees
+-   @egger1997bias — Bias in meta-analysis detected by a simple, graphical test
+-   @lewis2001forest — Forest plots: trying to see the wood and the trees
 
 ------------------------------------------------------------------------
 

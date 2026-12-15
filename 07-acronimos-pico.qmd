@@ -254,7 +254,7 @@ Comece com uma busca sensível (ampla) e depois refine conforme necessário. É 
 - @santos2007 — A estratégia PICO para a construção da pergunta de pesquisa
 - @richardson1995 — The well-built clinical question
 - @cooke2012 — Beyond PICO: the SPIDER tool for qualitative evidence synthesis
-- @nobre2004 — A prática clínica baseada em evidências
+- @nobre2003 — A prática clínica baseada em evidências
 
 ---
 

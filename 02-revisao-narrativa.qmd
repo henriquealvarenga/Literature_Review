@@ -11,7 +11,7 @@ Diferente de outros tipos de revisão, a narrativa não exige protocolo rígido,
 
 ::: {.callout-note}
 ## Definição
-A revisão narrativa é uma síntese qualitativa da literatura, na qual o autor seleciona, analisa e interpreta os estudos de forma discursiva, sem a obrigatoriedade de critérios sistemáticos de busca e seleção [@cavalcante2020].
+A revisão narrativa é uma síntese qualitativa da literatura, na qual o autor seleciona, analisa e interpreta os estudos de forma discursiva, sem a obrigatoriedade de critérios sistemáticos de busca e seleção [@canuto2020].
 :::
 
 ## Características principais
@@ -170,7 +170,7 @@ Evite transformar sua revisão em uma "colcha de retalhos" — uma sequência de
 ## Leituras recomendadas
 
 - @rother2007 — Revisão sistemática X revisão narrativa
-- @cavalcante2020 — Métodos de revisão bibliográfica nos estudos científicos
+- @canuto2020 — Métodos de revisão bibliográfica nos estudos científicos
 
 ---
 

@@ -510,7 +510,7 @@
           </if>
           <else>
             <text variable="edition"/>
-            <text term="edition" form="short" suffix="."/>
+            <text term="edition" form="short" prefix=" " suffix="."/>
           </else>
         </choose>
       </if>
@@ -1130,7 +1130,7 @@
             <text macro="publisher" prefix=". "/>
             <!--incluido genre para funcionar manuscript no Mendeley-->
             <text variable="genre" prefix=" " suffix="."/>
-            <text macro="access" suffix="."/>
+            <text macro="access"/>
           </group>
         </else-if>
         <else-if type="song">

@@ -284,7 +284,7 @@ Muitos periódicos exigem o checklist PRISMA preenchido como condição para sub
 - @higgins2019 — Cochrane Handbook for Systematic Reviews of Interventions
 - @page2021 — The PRISMA 2020 statement
 - @moher2009 — PRISMA statement (versão original)
-- @sampaio2007 — Estudos de revisão sistemática: um guia para síntese criteriosa
+- @sampaio2007estudos — Estudos de revisão sistemática: um guia para síntese criteriosa
 
 ---
 

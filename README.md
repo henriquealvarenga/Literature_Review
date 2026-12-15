@@ -85,7 +85,9 @@ para ver o build.
 │
 ├── images/                  # imagens estáticas (logo, forest plot, etc.)
 ├── code/                    # scripts standalone (forestplot.r/py) — NÃO rodam no render
-├── references/              # references.bib, CSL styles, PDFs de referência
+├── references/              # references.bib (gerado do .bib mestre do autor pelo Acervo Lab:
+│                            #   não se edita à mão) e CSL styles; os PDFs das obras ficam na
+│                            #   biblioteca do autor
 │
 ├── .github/workflows/
 │   └── publish.yml          # CI: roda quarto render e publica no GitHub Pages
