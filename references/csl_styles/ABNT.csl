@@ -400,7 +400,7 @@
             <text variable="publisher"/>
           </if>
           <else>
-            <text term="no date" form="short" font-style="italic" prefix="[" suffix="]"/>
+            <text term="no-publisher" form="short" font-style="italic" prefix="[" suffix="]"/>
           </else>
         </choose>
       </group>
@@ -1177,9 +1177,26 @@
           <text macro="container-title"/>
           <text variable="collection-title" prefix=": " suffix="."/>
           <text macro="locators"/>
-          <text variable="publisher-place"/>
-          <text variable="publisher" suffix=", "/>
-          <text macro="issued" prefix=", "/>
+          <choose>
+            <if variable="container-title collection-title" match="any">
+              <group delimiter=", " prefix=", ">
+                <group delimiter=": ">
+                  <text variable="publisher-place"/>
+                  <text variable="publisher"/>
+                </group>
+                <text macro="issued"/>
+              </group>
+            </if>
+            <else>
+              <group delimiter=", " prefix=" ">
+                <group delimiter=": ">
+                  <text variable="publisher-place"/>
+                  <text variable="publisher"/>
+                </group>
+                <text macro="issued"/>
+              </group>
+            </else>
+          </choose>
           <text macro="access"/>
           <text variable="medium"/>
           <text variable="genre"/>
